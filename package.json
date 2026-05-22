@@ -1,0 +1,53 @@
+{
+  "name": "@leonsilicon/tbcl",
+  "version": "0.0.1",
+  "description": "Taiwan Benchmarks for the Chinese Language (TBCL) word list as JSON.",
+  "homepage": "https://github.com/leonsilicon/tbcl#readme",
+  "bugs": {
+    "url": "https://github.com/leonsilicon/tbcl/issues"
+  },
+  "license": "MIT",
+  "author": "Leon Silicon <leon@leonsilicon.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonsilicon/tbcl.git"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "tbcl.json"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./tbcl.json": "./tbcl.json",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "test": "vp test",
+    "check": "vp check",
+    "prepublishOnly": "bun run build",
+    "prepare": "vp config"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.2",
+    "@typescript/native-preview": "7.0.0-dev.20260509.2",
+    "bumpp": "^11.1.0",
+    "typescript": "^6.0.3",
+    "vite-plus": "^0.1.20"
+  },
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@latest",
+    "vitest": "npm:@voidzero-dev/vite-plus-test@latest"
+  },
+  "packageManager": "bun@1.3.14"
+}
