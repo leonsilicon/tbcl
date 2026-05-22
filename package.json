@@ -1,6 +1,6 @@
 {
   "name": "@leonsilicon/tbcl",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Taiwan Benchmarks for the Chinese Language (TBCL) word list as JSON.",
   "homepage": "https://github.com/leonsilicon/tbcl#readme",
   "bugs": {

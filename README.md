@@ -38,7 +38,7 @@ Each entry is an array of five values:
 | 3     | `wFreq`       | `number` | Written-corpus frequency               |
 | 4     | `sFreq`       | `number` | Spoken-corpus frequency                |
 
-The original CSV is also shipped at `tbcl/tbcl.csv`.
+The original CSV is also shipped at `@leonsilicon/tbcl/tbcl.csv`.
 
 ## Building from source
 
